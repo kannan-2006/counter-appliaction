@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    background-image: radial-gradient(circle farthest-corner at 10% 20%, rgba(235, 183, 241, 1) 17.3%, rgba(228, 145, 235, 1) 90%);
+    height: 350px;
+    width: 350px;
+    border-radius: 50px;
+}
+
+.bg-image {
+    background-image: url("https://img.freepik.com/premium-photo/white-background_1129442-449.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    height: 100vh;
+}
+
+.number {
+    font-size: 65px;
+    font-weight: bold;
+    font-family: "Roboto";
+}
+
+.button-decrement {
+    font-size: 15px;
+    height: 30px;
+    width: 95px;
+    font-weight: 500;
+    border-radius: 8px;
+    border-width: 0px;
+    background-color: #fc0303;
+    color: #ebdfdf;
+    font-family: "Roboto";
+}
+
+.button-reset {
+    font-size: 15px;
+    height: 30px;
+    width: 70px;
+    font-weight: 500;
+    border-radius: 8px;
+    border-width: 0px;
+    background-color: #0a0000;
+    color: #ebdfdf;
+    font-family: "Roboto";
+}
+
+.button-increment {
+    font-size: 15px;
+    height: 30px;
+    width: 95px;
+    font-weight: 500;
+    border-radius: 8px;
+    border-width: 0px;
+    background-color: #036e1a;
+    color: #ebdfdf;
+    font-family: "Roboto";
+}
